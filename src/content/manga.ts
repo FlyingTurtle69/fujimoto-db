@@ -431,6 +431,25 @@ export const MANGA = defineRecord<Manga>()({
       en: "I wasn't able to find proof that the image I used here is actually from this manga. It's been used on [AniList](https://anilist.co/manga/128751/Seigi-no-Mikata) and [Twitter](https://x.com/MetiNTBG/status/1588775319737360384) for example, but the image is broken on the competition page.",
     },
   },
+  kamisamachan: {
+    name: {
+      en: '"God-chan" Remake',
+      jp: "「神様ちゃん」のリメイク",
+      "en-romaji": '"Kamisama-chan" no Rimeiku',
+    },
+    alias: "nagato",
+    date: { year: 2013, certainty: "?" },
+    dateProof: {
+      en: "The second post mentioning it on [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) seemed to think it had been deleted, so it was likely deleted before that post was made, 30 March 2013. The other post mentioning it was made on the 25th and they say that they can't believe _A Forced Game_ was 3 years ago. _A Forced Game_ came out around February 2010. Given all this, I think it's likely that it came out February or March 2013.",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "This work has very little evidence to be honest. [This thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) is the only place I know that references it. It has two posts that refer to it exactly as _\"God-chan\" Remake_ so I think it is likely that that is its actual name, but its possible that it isn't. We do not know if \"God-chan\" is a work that Fujimoto himself made earlier and is remaking, if it's someone else's work, or if it's not actually a remake at all.",
+    },
+    note: {
+      en: "The art quality was apparantly much better than his earlier work like _A Forced Game_ according to [someone](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) who had read it.",
+    },
+  },
   kamihikouki: {
     name: {
       en: "Paper Planes",
