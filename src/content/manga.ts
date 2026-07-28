@@ -176,16 +176,16 @@ export const MANGA = defineRecord<Manga>()({
     },
     alias: "nagato",
     type: "one-shot",
-    date: { year: 2011, certainty: "?" },
+    date: { year: 2011, month: 4, day: 6, certainty: "=" },
     dateProof: {
-      en: "The manga that we know the dates of on [this page](http://nagatoisme.web.fc2.com/sonota.html) appear to be in chronological order. If the ones we don't know the dates of are as well, then that would mean this manga came out in late 2010 or early 2011. The latest it could have been published is 11 June 2011 because that is the modified date of an [image](https://pierrot.fool.jp/comic/nounaioff/4_3.png) that mentions it.",
+      en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) lists the updated date as 6 April and the [comments page](https://web.archive.org/web/20130301002554/http://neetsha.jp/inside/comment.php?id=10591)'s earliest comments are dated 6 April 2011.",
     },
     published: "unpublished",
     existenceProof: {
-      en: "It's listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html). Unfortunately, the link to it is now dead.",
+      en: "The [comments page](https://web.archive.org/web/20130301002554/http://neetsha.jp/inside/comment.php?id=10591) for it was archived. Also, it is listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html).",
     },
     note: {
-      en: "The title is shortened on this [page](http://nagatoisme.web.fc2.com/sonota.html) as 明日戦; the full title can be seen in this [manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) where an incomplete list of works by NagatoIsMe was included. The same manga also claimed that _Tomorrow, on the Planet where War Commences_ was a one-shot work.",
+      en: 'The title is shortened on [one of Fujimoto\'s websites](http://nagatoisme.web.fc2.com/sonota.html) as 明日戦. [This contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) claimed that _Tomorrow, on the Planet where War Commences_ was a one-shot work.\n\nThis work appears to have been in colour, at least partially, since there are comments complimenting the colours.\n\nIt may have had some kind of anti-war message based on the name and this comment: 「これはアメリカ人に読ませたほうがいい」("Americans should be made to read this").',
     },
   },
   ac: {
@@ -195,16 +195,16 @@ export const MANGA = defineRecord<Manga>()({
     },
     alias: "nagato",
     type: "one-shot",
-    date: { year: 2011, certainty: "?" },
+    date: { year: 2011, month: 4, day: 7, certainty: "=" },
     dateProof: {
-      en: "The manga that we know the dates of on [this page](http://nagatoisme.web.fc2.com/sonota.html) appear to be in chronological order. If the ones we don't know the dates of are as well, then that would mean this manga came out in late 2010 or early 2011. The latest it could have been published is 11 June 2011 because that is the modified date of an [image](https://pierrot.fool.jp/comic/nounaioff/4_3.png) that mentions it.",
+      en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) lists the updated date as 7 April and the [comments page](https://web.archive.org/web/20111201132303/http://neetsha.jp/inside/comment.php?id=10596)'s earliest comments that we have access to are dated 7 April 2011 (though there are 8 comments that were not archived that may have been from an earlier date).",
     },
     published: "unpublished",
     existenceProof: {
-      en: "It's listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html). Unfortunately, the link to it is now dead.",
+      en: "The [comments page](https://web.archive.org/web/20130301002624/http://neetsha.jp/inside/comment.php?id=10596) for it was archived. Also, it is listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html).",
     },
     note: {
-      en: "The title is listed on this [page](http://nagatoisme.web.fc2.com/sonota.html) as AC; based on this [manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) where an incomplete list of works by NagatoIsMe was included, _AC_ is actually its full title. The same manga also claimed that _AC_ was a one-shot work.",
+      en: "[This contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) claimed that _AC_ was a one-shot work.",
     },
   },
   chinko: {
