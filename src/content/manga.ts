@@ -330,7 +330,7 @@ export const MANGA = defineRecord<Manga>()({
     type: "one-shot",
     date: { year: 2011, month: 11, day: 3, certainty: "=" },
     dateProof: {
-      en: "The image files of the manga, such as [this one](http://nagatoisme.web.fc2.com/de01.jpg), have a modified date of November 3, 2011 (Note that I think this modified date won't be there if you download normally. I think you need to use a tool like `wget`).",
+      en: "The image files of the manga, such as [this one](http://nagatoisme.web.fc2.com/de01.jpg), have a modified date of November 3, 2011 (Note that I think this modified date won't be there if you download normally. I think you need to use a tool like `wget`). Also if _Pokémon_ is actually another name for Dejimon (see below), then [Neetsha](https://web.archive.org/web/20120501225506/http://neetsha.jp/inside/main.php?page=5) had its last updated date as this date and the earliest [comments](https://web.archive.org/web/20130301002218/http://neetsha.jp/inside/comment.php?id=11988) were on this date too.",
     },
     jpLink: "http://nagatoisme.web.fc2.com/dezimontop.html",
     mokuro: "デジモン",
@@ -343,6 +343,9 @@ export const MANGA = defineRecord<Manga>()({
       en: "https://mangadex.org/title/77fe6719-b360-45fb-ad4d-7d1e7200649f/dezimon",
     },
     published: "self-published",
+    note: {
+      en: "As mentioned above, Neetsha had a work by NagatoIsMe called ポケモン (_Pokémon_) that seemed to be released on the same date. There are also [comments](https://web.archive.org/web/20130301002218/http://neetsha.jp/inside/comment.php?id=11988) that talk about the angel character, the story being gay, and there's even a comment that seems to be talking about how they thought the title was _Pokémon_ but then it was _Dejimon_. From this, it's clear that _Pokémon_ and _Dejimon_ must at least be related somehow, and they may even be the same work. Furthermore, the English translation of the title might be better translated as Digimon since the Japanese title (デジモン) is the same spelling as the Digimon media franchise.",
+    },
   },
   niwaniwa: {
     name: {
