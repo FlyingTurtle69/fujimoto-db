@@ -1,5 +1,6 @@
 ---
 import MangaList from "@/components/MangaList.astro";
+import MarkdownSection from "@/components/MarkdownSection.astro";
 import Overview from "@/components/Overview.astro";
 import { COLLECTIONS } from "@/content/collections";
 import Layout from "@/layouts/Layout.astro";
@@ -19,4 +20,5 @@ const col = COLLECTIONS[collection];
 <Layout>
   <Overview {...col} locale={locale} id={collection} />
   <MangaList manga={col.manga} locale={locale} />
+  <MarkdownSection heading={{ en: "Note" }} text={col.note} />
 </Layout>

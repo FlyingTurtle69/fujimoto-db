@@ -9,6 +9,7 @@ interface Collection {
   jpLink?: string;
   enLink?: string;
   manga: MangaId[];
+  note?: Word;
 }
 
 export const COLLECTIONS = defineRecord<Collection>()({
@@ -42,6 +43,9 @@ export const COLLECTIONS = defineRecord<Collection>()({
     jpLink: "http://namakuriimu.web.fc2.com/tindex.html",
     enLink: "/en/remake/nagatotan",
     manga: ["sayonaraheaven", "pasokon"],
+    note: {
+      en: "This used to exist on Neetsha, as evidenced by [this archived list](https://web.archive.org/web/20110607210012/http://neetsha.jp/inside/main.php?page=6) and the archived [comments](https://web.archive.org/web/20130228014445/http://neetsha.jp/inside/comment.php?id=9080).\n\n[This image](http://namakuriimu.web.fc2.com/t01top.jpg) used to be the old cover image, as seen in [this archive](https://web.archive.org/web/20100817124514/http://namakuriimu.web.fc2.com/tindex.html). Based on the file name, [this image](http://namakuriimu.web.fc2.com/t02top.jpg) was also the cover at one point.",
+    },
   },
 });
 

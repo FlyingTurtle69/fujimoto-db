@@ -55,7 +55,7 @@ export const MANGA = defineRecord<Manga>()({
       jp: "https://www.shonenjump.com/jisedai_manga/publication.html",
     },
     note: {
-      en: "This won the first [JUMP Next Generation Grand Prix](https://www.shonenjump.com/jisedai_manga/publication.html).\n\nThe English translation of the title comes from the [end](http://namakuriimu.web.fc2.com/index2.html) of the manga itself.",
+      en: "This won the first [JUMP Next Generation Grand Prix](https://www.shonenjump.com/jisedai_manga/publication.html).\n\nThe English translation of the title comes from the [end](http://namakuriimu.web.fc2.com/index2.html) of the manga itself.\n\n",
     },
   },
   pantz: {
@@ -93,9 +93,9 @@ export const MANGA = defineRecord<Manga>()({
     },
     alias: "nagato",
     type: "series",
-    date: { year: 2010, month: 9, day: 14, certainty: "=" },
+    date: { year: 2010, month: 8, day: 13, certainty: "=" },
     dateProof: {
-      en: "The image files of pages 1 to 6 of the first chapter have a modified date of 13 August 2010, whereas pages 7 to [11](http://namakuriimu.web.fc2.com/t011.jpg) have a modified date of 14 September. I decided to use the latter date because I thought that maybe Fujimoto didn't release the first chapter until all the pages were complete.",
+      en: "The image files of pages [1](http://namakuriimu.web.fc2.com/t001.jpg) to 6 of the first chapter have a modified date of 13 August 2010, whereas pages 7 to 11 have a modified date of 14 September. An [archive](https://web.archive.org/web/20100817124514/http://namakuriimu.web.fc2.com/tindex.html) exists from 17 August 2010. From this, it would seem that it initially only had the first 6 pages or Fujimoto later updated the later pages.",
     },
     jpLink: "http://namakuriimu.web.fc2.com/t1.html",
     enLink: "/en/remake/pasokon/1",
@@ -118,6 +118,9 @@ export const MANGA = defineRecord<Manga>()({
         mokuro: "パソコンと彼女２",
       },
     ],
+    note: {
+      en: "[This picture of the wedding ring](http://namakuriimu.web.fc2.com/t02top.jpg) exists, although it is not linked anywhere on the website currently. It seems it at one point was the image on the [NagatoIsMe Short Story Collection](http://namakuriimu.web.fc2.com/tindex.html) page.",
+    },
   },
   kakikata: {
     name: {
@@ -562,7 +565,7 @@ export const MANGA = defineRecord<Manga>()({
     type: "series",
     date: { year: 2014, month: 9, day: 29, certainty: "=" },
     dateProof: {
-      en: "Last updated date on this [Neetsha](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) archive. This is probably not the date that the first chapter was published.",
+      en: "Last updated date on this [Neetsha](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) archive. This is probably not the date that the first chapter was published. The earliest archived [comment](https://web.archive.org/web/20150402082412/http://neetsha.jp/inside/comment.php?id=16884) is also from this date, but there are 12 comments before it that were not archived.",
     },
     existenceProof: {
       en: "There's an archive [here](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) and Nagato is listed as the author, although the links to actually read the manga were not archived. There's also [this website](http://nkng.blog.fc2.com/?pc) where someone posted fanart that Nagato drew for them, and they mention that _Diary Manga for the Prevention of Dementia_ is currently being serialised by him.",
