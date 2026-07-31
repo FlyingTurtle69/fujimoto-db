@@ -42,9 +42,9 @@ export const MANGA = defineRecord<Manga>()({
     },
     alias: "nagato",
     type: "series",
-    date: { year: 2010, month: 2, day: 8, certainty: "=" },
+    date: { year: 2010, month: 1, day: 31, certainty: "=" },
     dateProof: {
-      en: "The image files of the first chapter, such as [this one](http://namakuriimu.web.fc2.com/1.jpg), have a modified date of February 8, 2010 (Note that I think this modified date won't be there if you download normally. I think you need to use a tool like `wget`). There is also [fanart](https://www.neetsha.jp/oekaki/log/?bbs=3&res=15790) dated 18 February 2010, so it must have been public before then. At the end of the manga, it says that the published date was [1/31~](http://namakuriimu.web.fc2.com/index2.html) (as in around the 31st of January) so that might be a better date than the one I've used here.",
+      en: "At the end of the manga, it says that the published date was [2010 1/31~](http://namakuriimu.web.fc2.com/index2.html). The image files of the first chapter, such as [this one](http://namakuriimu.web.fc2.com/1.jpg), have a modified date of February 8, 2010 but a bunch of the images from other chapters have modified dates of just a few hours after, and [this archive](https://web.archive.org/web/20100211220317/http://namakuriimu.web.fc2.com/) shows that by 11 February there were 14 chapters, so I think it's likely Fujimoto just uploaded or updated the files then, and that wasn't the start date.",
     },
     jpLink: "http://namakuriimu.web.fc2.com/",
     published: "self-published",
@@ -55,7 +55,7 @@ export const MANGA = defineRecord<Manga>()({
       jp: "https://www.shonenjump.com/jisedai_manga/publication.html",
     },
     note: {
-      en: "This won the first [JUMP Next Generation Grand Prix](https://www.shonenjump.com/jisedai_manga/publication.html).\n\nThe English translation of the title comes from the [end](http://namakuriimu.web.fc2.com/index2.html) of the manga itself.\n\n",
+      en: "This won the first [JUMP Next Generation Grand Prix](https://www.shonenjump.com/jisedai_manga/publication.html).\n\nThe English translation of the title comes from the [end](http://namakuriimu.web.fc2.com/index2.html) of the manga itself.\n\nThere's an [archive](https://web.archive.org/web/20110607205829/http://neetsha.jp/inside/main.php?page=10) of it being listed on Neetsha and you can read some [comments](https://web.archive.org/web/20130228012322/http://neetsha.jp/inside/comment.php?id=7876) too.\n\n[This archive](https://web.archive.org/web/20100211220317/http://namakuriimu.web.fc2.com/) shows that it originally used a different [cover image](https://namakuriimu.web.fc2.com/top.jpg).",
     },
   },
   pantz: {
