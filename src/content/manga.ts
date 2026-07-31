@@ -185,10 +185,10 @@ export const MANGA = defineRecord<Manga>()({
     },
     published: "unpublished",
     existenceProof: {
-      en: "The [comments page](https://web.archive.org/web/20130301002554/http://neetsha.jp/inside/comment.php?id=10591) for it was archived. Also, it is listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html).",
+      en: "The [comments page](https://web.archive.org/web/20130301002554/http://neetsha.jp/inside/comment.php?id=10591) for it was archived. Also, it is listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html) (though with the shortened name, 明日戦).",
     },
     note: {
-      en: 'The title is shortened on [one of Fujimoto\'s websites](http://nagatoisme.web.fc2.com/sonota.html) as 明日戦. [This contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) claimed that _Tomorrow, on the Planet where War Commences_ was a one-shot work.\n\nThis work appears to have been in colour, at least partially, since there are comments complimenting the colours.\n\nIt may have had some kind of anti-war message based on the name and this comment: 「これはアメリカ人に読ませたほうがいい」("Americans should be made to read this").',
+      en: 'This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _Tomorrow, on the Planet where War Commences_ was a one-shot work.\n\nThis work appears to have been in colour, at least partially, since there are comments complimenting the colours.\n\nIt may have had some kind of anti-war message based on the name and this comment: 「これはアメリカ人に読ませたほうがいい」("Americans should be made to read this").',
     },
   },
   ac: {
@@ -207,7 +207,7 @@ export const MANGA = defineRecord<Manga>()({
       en: "The [comments page](https://web.archive.org/web/20130301002624/http://neetsha.jp/inside/comment.php?id=10596) for it was archived. Also, it is listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html).",
     },
     note: {
-      en: "[This contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) claimed that _AC_ was a one-shot work.",
+      en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _AC_ was a one-shot work.",
     },
   },
   chinko: {
