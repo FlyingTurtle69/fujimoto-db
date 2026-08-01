@@ -445,21 +445,21 @@ export const MANGA = defineRecord<Manga>()({
   },
   kamisamachan: {
     name: {
-      en: '"God-chan" Remake',
-      jp: "「神様ちゃん」のリメイク",
-      "en-romaji": '"Kamisama-chan" no Rimeiku',
+      en: "God-chan",
+      jp: "神様ちゃん",
+      "en-romaji": "Kamisama-chan",
     },
     alias: "nagato",
-    date: { year: 2013, certainty: "?" },
+    date: { year: 2013, month: 3, day: 23, certainty: "=" },
     dateProof: {
-      en: "The second post mentioning it on [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) seemed to think it had been deleted, so it was likely deleted before that post was made, 30 March 2013. The other post mentioning it was made on the 25th and they say that they can't believe _A Forced Game_ was 3 years ago. _A Forced Game_ came out around February 2010. Given all this, I think it's likely that it came out February or March 2013.",
+      en: "This [archived Neetsha page](https://web.archive.org/web/20130324023734/https://neetsha.jp/inside/main.php) lists the last updated date as 23 March 2013. The second post mentioning it on [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) seemed to think it had been deleted, so it was likely deleted before that post was made, 30 March 2013. It being deleted may have coincided with the end of the tournament's first round (see below).",
     },
     published: "unpublished",
     existenceProof: {
-      en: "This work has very little evidence to be honest. [This thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) is the only place I know that references it. It has two posts that refer to it exactly as _\"God-chan\" Remake_ so I think it is likely that that is its actual name, but its possible that it isn't. We do not know if \"God-chan\" is a work that Fujimoto himself made earlier and is remaking, if it's someone else's work, or if it's not actually a remake at all.",
+      en: "This [archived Neetsha page](https://web.archive.org/web/20130324023734/https://neetsha.jp/inside/main.php) lists it, [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) has references to it, and there are references to it in 新都社マロン 読み専スレ. To access the last one, go [here](https://w.atwiki.jp/neetsha-marron/) and download the 21-30 and 31-40 zip files. Then unzip and you will probably have to convert to utf-8 to be able to read it.",
     },
     note: {
-      en: "The art quality was apparantly much better than his earlier work like _A Forced Game_ according to [someone](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) who had read it.",
+      en: 'The full name this was posted under on Neetsha was 「裏サンデー第一回裏ブロック『神様ちゃん』」. Based off this and discussion in the other sources mentioned above, it seems like this was made around the same time as a manga tournament was happening, but it was not submitted to the tournament.\n\nThe genre on Neetsha was listed as 「極秘リメイク極秘」(meaning "top secret remake top secret") and in [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) it is referred to as 『「神様ちゃん」のリメイク』("God-chan" Remake) so it seems this was a remake of something.\n\nThe art quality was apparantly much better than his earlier work like _A Forced Game_ according to [someone](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) who had read it.',
     },
   },
   kamihikouki: {
