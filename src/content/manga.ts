@@ -443,6 +443,21 @@ export const MANGA = defineRecord<Manga>()({
       en: "I wasn't able to find proof that the image I used here is actually from this manga. It's been used on [AniList](https://anilist.co/manga/128751/Seigi-no-Mikata) and [Twitter](https://x.com/MetiNTBG/status/1588775319737360384) for example, but the image is broken on the competition page.",
     },
   },
+  killfull: {
+    name: { jp: "KillFull" },
+    alias: "nagato",
+    date: { year: 2013, month: 3, day: 5, certainty: "=" },
+    dateProof: {
+      en: "There is a post in 新都社マロン 読み専スレ that looks like a copy-paste of a fastneet search. This search lists the last updated date as 5 March. The earliest post that directly mentions _KillFull_ was posted on 6 March 2013. There was a post on 5 March 2013 saying that NagatoIsMe has a new work, which is probably referring to this.",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "There are a few posts in 新都社マロン 読み専スレ that mention it. To read these, go [here](https://w.atwiki.jp/neetsha-marron/) and download the 21-30 and 31-40 zip files. Then unzip and you will probably have to convert to utf-8 to be able to read it.",
+    },
+    note: {
+      en: "From the above mentioned posts, we know that its Neetsha id was 14515 (though I couldn't find any archived references of it on Neetsha), it was posted in 別冊少女きぼん (so I guess it was a shojo manga?), and the genre Fujimoto gave it was おちんちんランド (penis land).",
+    },
+  },
   kamisamachan: {
     name: {
       en: "God-chan",
