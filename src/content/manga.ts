@@ -145,7 +145,7 @@ export const MANGA = defineRecord<Manga>()({
   },
   review: {
     name: {
-      en: "Even so, I Suppose I'll Start the Review",
+      en: "Even so, I Suppose I'll Start the Reviews",
       jp: "それでも私はレビューを始めるのだろう",
       "en-romaji": "Soredemo Watashi wa Rebyū o Hajimeru no darō",
     },
@@ -157,6 +157,9 @@ export const MANGA = defineRecord<Manga>()({
     },
     jpLink: "http://namakuriimu.web.fc2.com/reindex.html",
     published: "self-published",
+    note: {
+      en: "The manga that's reviewed in chapter 2 is 彷徨うことにはもう慣れた？ which can be read [here](https://web.archive.org/web/20100415195138/http://www.geocities.jp/kawazunohoukou/). There is a [comment](https://neetsha.jp/inside/comment.php?id=6682) saying they came from the review manga. The [fanart](http://namakuriimu.web.fc2.com/retop.jpg) Fujimoto drew for it probably used to be the cover image. The other manga mentioned in chapter 2 is [家族がいた](https://neetsha.jp/inside/comic.php?id=8535).\n\nThe manga that's reviewed in chapter 3 is [ナックルボンバー](https://neetsha.jp/inside/comic.php?id=7020). The current cover image is the fanart Fujimoto drew for it.",
+    },
   },
   sayonaraheaven: {
     name: {
