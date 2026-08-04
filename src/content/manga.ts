@@ -156,6 +156,7 @@ export const MANGA = defineRecord<Manga>()({
       en: "The image files of the first chapter, such as [this one](http://namakuriimu.web.fc2.com/re001.jpg), have a modified date of October 16, 2010 (Note that I think this modified date won't be there if you download normally. I think you need to use a tool like `wget`).",
     },
     jpLink: "http://namakuriimu.web.fc2.com/reindex.html",
+    enLink: "https://x.com/voixirial/status/2084384687716233675",
     published: "self-published",
     note: {
       en: "The manga that's reviewed in chapter 2 is 彷徨うことにはもう慣れた？ which can be read [here](https://web.archive.org/web/20100415195138/http://www.geocities.jp/kawazunohoukou/). There is a [comment](https://neetsha.jp/inside/comment.php?id=6682) saying they came from the review manga. The [fanart](http://namakuriimu.web.fc2.com/retop.jpg) Fujimoto drew for it probably used to be the cover image. The other manga mentioned in chapter 2 is [家族がいた](https://neetsha.jp/inside/comic.php?id=8535).\n\nThe manga that's reviewed in chapter 3 is [ナックルボンバー](https://neetsha.jp/inside/comic.php?id=7020). The current cover image is the fanart Fujimoto drew for it.",
