@@ -40,8 +40,14 @@ const cover = getCover("nagatotan", locale);
       <Image src={cover!} alt="" />
     </div>
     <br />
-    &nbsp;<a href="http://namakuriimu.web.fc2.com/koi1.html"
-      >{displayWord(MANGA.sayonaraheaven.name, locale)}(NEW)</a
+    &nbsp;<a
+      href={displayWord(
+        {
+          jp: "http://namakuriimu.web.fc2.com/koi1.html",
+          en: "https://x.com/voixirial/status/2084797782242578904",
+        },
+        locale,
+      )}>{displayWord(MANGA.sayonaraheaven.name, locale)}(NEW)</a
     >
     <br />
     &nbsp;<a href={`/${locale}/remake/pasokon/1`}

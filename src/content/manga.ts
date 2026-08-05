@@ -175,6 +175,7 @@ export const MANGA = defineRecord<Manga>()({
       en: "The image files of the manga, such as [this one](http://namakuriimu.web.fc2.com/koi1.jpg), have a modified date of November 7, 2010 (Note that I think this modified date won't be there if you download normally. I think you need to use a tool like `wget`).",
     },
     jpLink: "http://namakuriimu.web.fc2.com/koi1.html",
+    enLink: "https://x.com/voixirial/status/2084797782242578904",
     mokuro: "サヨナラヘヴン",
     published: "self-published",
   },
@@ -265,6 +266,8 @@ export const MANGA = defineRecord<Manga>()({
       en: "The image files of the manga, such as [this one](http://nagatohaore.web.fc2.com/001.jpg), have a modified date of June 5, 2011 (Note that I think this modified date won't be there if you download normally. I think you need to use a tool like `wget`).",
     },
     jpLink: "http://nagatohaore.web.fc2.com/01.htm",
+    enLink:
+      "https://www.reddit.com/r/Chainsawfolk/comments/1vg8llo/an_early_tatsuki_fujimoto_one_shot_uchuu_ni/",
     published: "self-published",
   },
   tettereposannu: {
