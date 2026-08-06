@@ -58,18 +58,6 @@ export const MANGA = defineRecord<Manga>()({
       en: "This won the first [JUMP Next Generation Grand Prix](https://www.shonenjump.com/jisedai_manga/publication.html).\n\nThe English translation of the title comes from the [end](http://namakuriimu.web.fc2.com/index2.html) of the manga itself.\n\nThere's an [archive](https://web.archive.org/web/20110607205829/http://neetsha.jp/inside/main.php?page=10) of it being listed on Neetsha and you can read some [comments](https://web.archive.org/web/20130228012322/http://neetsha.jp/inside/comment.php?id=7876) too.\n\n[This archive](https://web.archive.org/web/20100211220317/http://namakuriimu.web.fc2.com/) shows that it originally used a different [cover image](https://namakuriimu.web.fc2.com/top.jpg).\n\n[This page](http://namakuriimu.web.fc2.com/91.jpg) does not appear in any of the chapters. Based on the file name however, it seems like it is supposed to go in chapter 5, right before the 「ええー」 page. In my opinion, this page makes that part a bit clearer.",
     },
   },
-  pantz: {
-    name: { jp: "PANTZ" },
-    alias: "nagato",
-    date: { year: 2010, certainty: "?" },
-    dateProof: {
-      en: "The [Neetsha Wiki](https://web.archive.org/web/20160422192139/http://wiki.neetsha.jp/index.php/%E9%95%B7%E9%96%80%E3%81%AF%E4%BF%BA) lists the following as works by NagatoIsMe: _A Forced Game_, _PANTZ_, _Warship Kick_, _Even so, I Suppose I'll Start the Review_ and _NagatoIsMe Short Story Collection_. Besides PANTZ, these are all in chronological order (if using the dates when they ended). If we assume that PANTZ is also ordered chronologically, then it must have been made in 2010, sometime between February and August.\n\nThis [comment](https://neetsha.jp/inside/comment.php?id=10915&limit=1000#comment_410448) asking why PANTZ was deleted was posted on 26 May 2011, so at the very least we know it must have been older than that.",
-    },
-    published: "unpublished",
-    existenceProof: {
-      en: "The [Neetsha Wiki](https://web.archive.org/web/20160422192139/http://wiki.neetsha.jp/index.php/%E9%95%B7%E9%96%80%E3%81%AF%E4%BF%BA) article on NagatoIsMe listed PANTZ as one of his works. There is also a comment [here](https://neetsha.jp/inside/comment.php?id=10915&limit=1000#comment_410448) asking why PANTZ was deleted.",
-    },
-  },
   kankeri: {
     name: {
       en: "Warship Kick",
@@ -141,6 +129,22 @@ export const MANGA = defineRecord<Manga>()({
     published: "self-published",
     note: {
       en: "This is one work of an anthology made by a bunch of Neetsha artists.",
+    },
+  },
+  pantz: {
+    name: { jp: "PANTZ" },
+    alias: "nagato",
+    type: "one-shot",
+    date: { year: 2010, month: 9, day: 24, certainty: "=" },
+    dateProof: {
+      en: "This [archived Neetsha page](https://web.archive.org/web/20110430111629/http://neetsha.com/inside/main.php?page=6) lists the date as 24 September and the earliest [comments](https://web.archive.org/web/20100928203632/http://neetsha.com/inside/comment.php?id=9335) for it are from that date too. This [comment](https://neetsha.jp/inside/comment.php?id=10915&limit=1000#comment_410448) asking why PANTZ was deleted was posted on 26 May 2011, so we know it was deleted before then and based on the first archived page existing, we know it was deleted after 30 April 2011.",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "There's an archive [here](https://web.archive.org/web/20100928135109/http://neetsha.com/inside/main.php?id=9335) and Nagato is listed as the author, although the links to actually read the manga were not archived. Based off of this page, we know that it was a one-shot with 17 pages.",
+    },
+    note: {
+      en: "Based on the [comments](https://web.archive.org/web/20100928203632/http://neetsha.com/inside/comment.php?id=9335), it seems like it had something to do with Fujimoto being accepted into university.",
     },
   },
   review: {
