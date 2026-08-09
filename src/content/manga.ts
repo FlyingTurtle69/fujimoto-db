@@ -163,7 +163,7 @@ export const MANGA = defineRecord<Manga>()({
     enLink: "https://x.com/voixirial/status/2084384687716233675",
     published: "self-published",
     note: {
-      en: "The manga that's reviewed in chapter 2 is 彷徨うことにはもう慣れた？ which can be read [here](https://web.archive.org/web/20100415195138/http://www.geocities.jp/kawazunohoukou/). There is a [comment](https://neetsha.jp/inside/comment.php?id=6682) saying they came from the review manga. The [fanart](http://namakuriimu.web.fc2.com/retop.jpg) Fujimoto drew for it probably used to be the cover image. The other manga mentioned in chapter 2 is [家族がいた](https://neetsha.jp/inside/comic.php?id=8535).\n\nThe manga that's reviewed in chapter 3 is [ナックルボンバー](https://neetsha.jp/inside/comic.php?id=7020). The current cover image is the fanart Fujimoto drew for it.",
+      en: "The manga that's reviewed in chapter 2 is 彷徨うことにはもう慣れた？ which can be read [here](https://web.archive.org/web/20100415195138/http://www.geocities.jp/kawazunohoukou/). There is a [comment](https://neetsha.jp/inside/comment.php?id=6682) saying they came from the review manga. The [fanart](http://namakuriimu.web.fc2.com/retop.jpg) Fujimoto drew for it probably used to be the cover image. The other manga mentioned in chapter 2 is [家族がいた](https://neetsha.jp/inside/comic.php?id=8535).\n\nThe manga that's reviewed in chapter 3 is [ナックルボンバー](https://neetsha.jp/inside/comic.php?id=7020). The current cover image is the fanart Fujimoto drew for it.\n\nYou can read contemporary [comments](https://web.archive.org/web/20101019193752/http://neetsha.com/inside/comment.php?id=9455) about the manga on Neetsha.",
     },
   },
   sayonaraheaven: {
@@ -267,12 +267,15 @@ export const MANGA = defineRecord<Manga>()({
     type: "one-shot",
     date: { year: 2011, month: 6, day: 5, certainty: "=" },
     dateProof: {
-      en: "The image files of the manga, such as [this one](http://nagatohaore.web.fc2.com/001.jpg), have a modified date of June 5, 2011 (Note that I think this modified date won't be there if you download normally. I think you need to use a tool like `wget`).",
+      en: "The image files of the manga, such as [this one](http://nagatohaore.web.fc2.com/001.jpg), have a modified date of June 5, 2011. Additionally, the earliest [comments](https://neetsha.jp/inside/comment.php?id=10965&limit=1000) of 夏漫画企画〜気持ち良い事（暗黒魔界編）〜 (which this manga was apart of) were posted on this date.",
     },
     jpLink: "http://nagatohaore.web.fc2.com/01.htm",
     enLink:
       "https://www.reddit.com/r/Chainsawfolk/comments/1vg8llo/an_early_tatsuki_fujimoto_one_shot_uchuu_ni/",
     published: "self-published",
+    note: {
+      en: "The top image on page 12 is a [photo of Israel attacking Gaza in 2009](https://x.com/devs_il/status/2085038856303481095).",
+    },
   },
   tettereposannu: {
     name: {
