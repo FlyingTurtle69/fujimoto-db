@@ -58,6 +58,41 @@ export const MANGA = defineRecord<Manga>()({
       en: "This won the first [JUMP Next Generation Grand Prix](https://www.shonenjump.com/jisedai_manga/publication.html).\n\nThe English translation of the title comes from the [end](http://namakuriimu.web.fc2.com/index2.html) of the manga itself.\n\nThere's an [archive](https://web.archive.org/web/20110607205829/http://neetsha.jp/inside/main.php?page=10) of it being listed on Neetsha and you can read some [comments](https://web.archive.org/web/20130228012322/http://neetsha.jp/inside/comment.php?id=7876) too.\n\n[This archive](https://web.archive.org/web/20100211220317/http://namakuriimu.web.fc2.com/) shows that it originally used a different [cover image](https://namakuriimu.web.fc2.com/top.jpg).\n\n[This page](http://namakuriimu.web.fc2.com/91.jpg) does not appear in any of the chapters. Based on the file name however, it seems like it is supposed to go in chapter 5, right before the 「ええー」 page. In my opinion, this page makes that part a bit clearer.",
     },
   },
+  hanma: {
+    name: {
+      en: "Yujiro Hanma-chan",
+      jp: "範馬勇次郎子ちゃん",
+      "en-romaji": "Hamma Yūjirō-kochan",
+    },
+    alias: "nagato",
+    date: { year: 2010, month: 2, day: 11, certainty: "=" },
+    dateProof: {
+      en: "This [archived Neetsha page](https://web.archive.org/web/20100212163240/http://neetsha.com:80/inside/main.php) lists the date as 11 February and the earliest [comments](https://web.archive.org/web/20100213231755/http://neetsha.com/inside/comment.php?id=7950) for it are from that date too. ",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "There's an archive [here](https://web.archive.org/web/20100213231859/http://neetsha.com/inside/main.php?id=7950) and Nagato is listed as the author, although the links to actually read the manga were not archived. At the time of this archive, it had 1 chapter and 19 pages. It was likely a one-shot since Fujimoto said that this is just a break from _A Forced Game_ and there's only 1 chapter in the archive, but the archive was captured only 2 days after it released so it's possible there were other chapters.",
+    },
+    note: {
+      en: "The Japanese title is Yujiro Hanma's name plus 子ちゃん (kochan). This is like a feminine / cutesy nickname sort of thing. E.g. in Chainsaw Man, Denji sometimes calls Power パワ子ちゃん (Pawakochan).",
+    },
+  },
+  zenjigensensou: {
+    name: {
+      en: "All-Dimensional War",
+      jp: "全次元戦争",
+      "en-romaji": "Zen Jigen Sensō",
+    },
+    alias: "nagato",
+    date: { year: 2010, month: 3, day: 15, certainty: "=" },
+    dateProof: {
+      en: "This [archived Neetsha page](https://web.archive.org/web/20100414175128/http://neetsha.com/inside/main.php?page=2) lists the date as 15 March.",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "This [archived Neetsha page](https://web.archive.org/web/20100414175128/http://neetsha.com/inside/main.php?page=2) lists it as being made by NagatoIsMe.",
+    },
+  },
   kankeri: {
     name: {
       en: "Warship Kick",
@@ -417,15 +452,18 @@ export const MANGA = defineRecord<Manga>()({
       jp: "火垂るの墓VSエイリアン",
       "en-romaji": "Hotaru no Haka VS Eirian",
     },
-    alias: "nagato",
+    alias: "hanako",
     type: "series",
-    date: { year: 2012, certainty: "?" },
+    date: { year: 2012, month: 7, day: 15, certainty: "=" },
     dateProof: {
-      en: "A Neetsha BBS [thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) dedicated to NagatoIsMe placed the work at NagatoIsMe's 2nd university year, whereas _Tetteleposan_ and _A Couple Clucking Chickens_ were placed at his first. Furthermore, the thread was posted on 11 August 2012 and it says that _Grave of the Fireflies VS Alien_ is currently being serialised. Based on the length of Fujimoto's other series he had made at that point, it's maybe more likely than not that it started after _Sword of Revenge_ was done.",
+      en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/224510507372130306). From [this archive](https://web.archive.org/web/20130704175305/http://neetsha.jp/inside/comic.php?id=13388) we know that it was deleted before 4 July 2013.",
     },
     published: "unpublished",
     existenceProof: {
-      en: 'Listed in a Neetsha BBS [thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) dedicated to NagatoIsMe. The thread also mentioned "a lifestyle shift from Teppei Koike to Oku Hanako", with Teppei Koike and Hanako Oku both being famed Japanese singers; this might refer to a Twitter profile picture change (@NagatoIsMe once used a photo of Teppei Koike as his profile picture, which can be seen from this [manga](https://pierrot.fool.jp/comic/nounaioff/n4.html)) or an alias change, but no further evidence have been found for either possibility for now. Also mentioned in a 5ch thread (archived [here](https://kako.5ch.io/test/read.cgi/wcomic/1468548781/)) dedicated to _Fire Punch_.',
+      en: "Listed in a Neetsha BBS [thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) dedicated to NagatoIsMe. Also mentioned in a 5ch thread (archived [here](https://kako.5ch.io/test/read.cgi/wcomic/1468548781/)) dedicated to _Fire Punch_. It is also listed on this [Neetsha archive](https://web.archive.org/web/20120823155008/http://neetsha.jp/inside/main.php?page=2).",
+    },
+    note: {
+      en: "There is only one other Neetsha [tweet](https://x.com/neetsha/status/225255984287854592) referencing this, so it seems it only had 2 chapters.",
     },
   },
   seigi: {
@@ -454,19 +492,40 @@ export const MANGA = defineRecord<Manga>()({
       en: "I wasn't able to find proof that the image I used here is actually from this manga. It's been used on [AniList](https://anilist.co/manga/128751/Seigi-no-Mikata) and [Twitter](https://x.com/MetiNTBG/status/1588775319737360384) for example, but the image is broken on the competition page.",
     },
   },
+  suzumushi: {
+    name: {
+      en: "Bell Cricket Recapture IRL Meetup",
+      jp: "鈴虫奪還オフレポ",
+      "en-romaji": "Suzumushi Dakkan Ofurepo",
+    },
+    alias: "nagato",
+    type: "one-shot",
+    date: { year: 2012, month: 11, day: 19, certainty: "=" },
+    dateProof: {
+      en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/270518663034052609).",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "The Neetsha Twitter account posted that he released it.",
+    },
+    note: {
+      en: "The author's comment said what the password to edit the work is. Less than an hour after the tweet was posted, [someone](https://neetshalog.web.fc2.com/1353262015.html#R191) asked if NagatoIsMe's work had already been deleted. They did not call it what the tweet called it, but maybe that was due to someone editing the title.\n\nSince there were no other Neetsha tweets announcing updates to it, it was probably a one-shot.",
+    },
+  },
   killfull: {
     name: { jp: "KillFull" },
     alias: "nagato",
+    type: "one-shot",
     date: { year: 2013, month: 3, day: 5, certainty: "=" },
     dateProof: {
-      en: "There is a post in 新都社マロン 読み専スレ that looks like a copy-paste of a fastneet search. This search lists the last updated date as 5 March. The earliest post that directly mentions _KillFull_ was posted on 6 March 2013. There was a post on 5 March 2013 saying that NagatoIsMe has a new work, which is probably referring to this.",
+      en: "[Neetsha's Twitter](https://x.com/neetsha/status/308916055223435264) posted that it was released on this date. There is also a post in 新都社マロン 読み専スレ that looks like a copy-paste of a fastneet search. This search lists the last updated date as 5 March. The earliest post that directly mentions _KillFull_ was posted on 6 March 2013. There was a post on 5 March 2013 saying that NagatoIsMe has a new work, which is probably referring to this.",
     },
     published: "unpublished",
     existenceProof: {
       en: "There are a few posts in 新都社マロン 読み専スレ that mention it. To read these, go [here](https://w.atwiki.jp/neetsha-marron/) and download the 21-30 and 31-40 zip files. Then unzip and you will probably have to convert to utf-8 to be able to read it.",
     },
     note: {
-      en: "From the above mentioned posts, we know that its Neetsha id was 14515 (though I couldn't find any archived references of it on Neetsha), it was posted in 別冊少女きぼん (so I guess it was a shojo manga?), and the genre Fujimoto gave it was おちんちんランド (penis land).",
+      en: "From the above mentioned posts, we know that it was posted in 別冊少女きぼん, and the genre Fujimoto gave it was おちんちんランド (penis land).\n\nSince there were no other Neetsha tweets announcing updates to it, it was probably a one-shot.",
     },
   },
   kamisamachan: {
@@ -476,16 +535,17 @@ export const MANGA = defineRecord<Manga>()({
       "en-romaji": "Kamisama-chan",
     },
     alias: "nagato",
+    type: "one-shot",
     date: { year: 2013, month: 3, day: 23, certainty: "=" },
     dateProof: {
-      en: "This [archived Neetsha page](https://web.archive.org/web/20130324023734/https://neetsha.jp/inside/main.php) lists the last updated date as 23 March 2013. The second post mentioning it on [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) seemed to think it had been deleted, so it was likely deleted before that post was made, 30 March 2013. It being deleted may have coincided with the end of the tournament's first round (see below).",
+      en: "This [archived Neetsha page](https://web.archive.org/web/20130324023734/https://neetsha.jp/inside/main.php) lists the last updated date as 23 March 2013. [Neetsha's Twitter](https://x.com/neetsha/status/315387810532167680) also announced that it was released on this date. The second post mentioning it on [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) seemed to think it had been deleted, so it was likely deleted before that post was made, 30 March 2013. It being deleted may have coincided with the end of the tournament's first round (see below).",
     },
     published: "unpublished",
     existenceProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20130324023734/https://neetsha.jp/inside/main.php) lists it, [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) has references to it, and there are references to it in 新都社マロン 読み専スレ. To access the last one, go [here](https://w.atwiki.jp/neetsha-marron/) and download the 21-30 and 31-40 zip files. Then unzip and you will probably have to convert to utf-8 to be able to read it.",
     },
     note: {
-      en: 'The full name this was posted under on Neetsha was 「裏サンデー第一回裏ブロック『神様ちゃん』」. Based off this and discussion in the other sources mentioned above, it seems like this was made around the same time as a manga tournament was happening, but it was not submitted to the tournament.\n\nThe genre on Neetsha was listed as 「極秘リメイク極秘」(meaning "top secret remake top secret") and in [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) it is referred to as 『「神様ちゃん」のリメイク』("God-chan" Remake) so it seems this was a remake of something.\n\nThe art quality was apparantly much better than his earlier work like _A Forced Game_ according to [someone](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) who had read it.',
+      en: 'The full name this was posted under on Neetsha was 「裏サンデー第一回裏ブロック『神様ちゃん』」. Based off this and discussion in the other sources mentioned above, it seems like this was made around the same time as a manga tournament was happening, but it was not submitted to the tournament.\n\nThe genre on Neetsha was listed as 「極秘リメイク極秘」(meaning "top secret remake top secret") and in [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) it is referred to as 『「神様ちゃん」のリメイク』("God-chan" Remake) so it seems this was a remake of something.\n\nThe art quality was apparantly much better than his earlier work like _A Forced Game_ according to [someone](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) who had read it.\n\nSince there were no other Neetsha tweets announcing updates to it, it was probably a one-shot.',
     },
   },
   kamihikouki: {
@@ -531,6 +591,29 @@ export const MANGA = defineRecord<Manga>()({
       jp: "https://jumpsq.shueisha.co.jp/mangasyou/crown/index05.html",
     },
     published: "published",
+    note: {
+      en: "Fujimoto later posted this on Neetsha in [2015](https://x.com/neetsha/status/616892763137703936), though it has now been deleted.",
+    },
+  },
+  urasunday: {
+    name: {
+      jp: "裏サンデー裏連載裏トーナメント裏ブロック",
+      en: "Ura Sunday Ura Serialisation Ura Tournament Ura Block",
+      "en-romaji": "Ura Sandē Ura Rensai Ura Tōnamento Ura Burokku",
+    },
+    alias: "nagato",
+    type: "one-shot",
+    date: { year: 2013, month: 10, day: 14, certainty: "=" },
+    dateProof: {
+      en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/389766073714618368).",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "The Neetsha Twitter account posted that he released it.",
+    },
+    note: {
+      en: 'Since there were no other Neetsha tweets announcing updates to it, it was probably a one-shot.\n\nAn hour before the tweet, Neetsha posted [this tweet](https://x.com/neetsha/status/389750859816378368) announcing that NagatoIsMe released "Ura Sunday Ura Serialisation Ura Tournament". From the timing and name being so similar, I assume that these are the same work, and Fujimoto just deleted the first one and reposted it under a new name.',
+    },
   },
   koiwamoumoku: {
     name: { en: "Love is Blind", jp: "恋は盲目", "en-romaji": "Koi wa Mōmoku" },
@@ -559,7 +642,7 @@ export const MANGA = defineRecord<Manga>()({
     type: "one-shot",
     date: { year: 2014, month: 2, day: 5, certainty: "=" },
     dateProof: {
-      en: "Last updated date where it was originally [uploaded](https://web.archive.org/web/20160723114659/http://neetsha.jp/inside/comic.php?id=15970). This was also published, under the name Fujimoto and including the last page, on [Shonen Jump+](https://shonenjumpplus.com/episode/13932016480028864148) on 24 April, 2017.",
+      en: "Last updated date where it was originally [uploaded](https://web.archive.org/web/20160723114659/http://neetsha.jp/inside/comic.php?id=15970). [Neetsha's Twitter](https://x.com/neetsha/status/430973307098107904) supports this. This was also published, under the name Fujimoto and including the last page, on [Shonen Jump+](https://shonenjumpplus.com/episode/13932016480028864148) on 24 April, 2017.",
     },
     jpLink: "https://shonenjumpplus.com/episode/13932016480028864148",
     summary: {
@@ -590,6 +673,42 @@ export const MANGA = defineRecord<Manga>()({
     },
     published: "published",
   },
+  daisan: {
+    name: {
+      jp: "第三回連載投稿トーナメント裏ブロック",
+      en: "Third Serialisation Submission Tournament Ura Block",
+      "en-romaji": "Daisankai Rensai Tōkō Tōnamento Ura Burokku",
+    },
+    alias: "nagato",
+    type: "one-shot",
+    date: { year: 2014, month: 8, day: 24, certainty: "=" },
+    dateProof: {
+      en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/503387598572630016).",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "The Neetsha Twitter account posted that he released it.",
+    },
+    note: {
+      en: 'Since there were no other Neetsha tweets announcing updates to it, it was probably a one-shot.\n\nThe author\'s comment said: "The present state of society reproduced in manga in detail"',
+    },
+  },
+  madoka: {
+    name: { en: "Madoka Magica 2", jp: "まどかまぎか２", "en-romaji": "Madoka Magika 2" },
+    alias: "nagato",
+    type: "one-shot",
+    date: { year: 2014, month: 9, day: 23, certainty: "=" },
+    dateProof: {
+      en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this date.",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "This automated [tweet](https://x.com/neetsha/status/514382840348172288) by Neetsha is about it. As of now, this is the only know reference to it.",
+    },
+    note: {
+      en: "It was likely a one-shot because the Neetsha Twitter account never posted about it being updated with another chapter.",
+    },
+  },
   ninchishou: {
     name: {
       en: "Diary Manga for the Prevention of Dementia",
@@ -600,13 +719,13 @@ export const MANGA = defineRecord<Manga>()({
     type: "series",
     date: { year: 2014, month: 9, day: 29, certainty: "=" },
     dateProof: {
-      en: "Last updated date on this [Neetsha](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) archive. This is probably not the date that the first chapter was published. The earliest archived [comment](https://web.archive.org/web/20150402082412/http://neetsha.jp/inside/comment.php?id=16884) is also from this date, but there are 12 comments before it that were not archived.",
+      en: "Neetsha's [tweet](https://x.com/neetsha/status/516243788612653058) announcing it was first released was posted at midnight of 29 September 2014. It then posted [again](https://x.com/neetsha/status/516385649880862720) at 9am and [again](https://x.com/neetsha/status/516564236223254528) at 9pm, so it seems all 3 chapters were posted on the same day. The last updated date on this [Neetsha](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) archive is also this date and the earliest archived [comment](https://web.archive.org/web/20150402082412/http://neetsha.jp/inside/comment.php?id=16884) is also from this date.",
     },
     existenceProof: {
-      en: "There's an archive [here](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) and Nagato is listed as the author, although the links to actually read the manga were not archived. There's also [this website](http://nkng.blog.fc2.com/?pc) where someone posted fanart that Nagato drew for them, and they mention that _Diary Manga for the Prevention of Dementia_ is currently being serialised by him.",
+      en: "There's an archive [here](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) and Nagato is listed as the author, although the links to actually read the manga were not archived.",
     },
     note: {
-      en: "You can see fanart of it [here](https://neetsha.jp/oekaki/log/?bbs=6&res=6026).",
+      en: 'You can see fanart of it [here](https://neetsha.jp/oekaki/log/?bbs=6&res=6026).\n\nFujimoto\'s comment for the first chapter was, "I have terrible memory so I write a diary manga." and his comment on the second chapter was exactly the same thing.',
     },
     published: "unpublished",
   },

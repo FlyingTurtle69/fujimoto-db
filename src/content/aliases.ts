@@ -83,6 +83,15 @@ export const ALIASES = defineRecord<Alias>()({
       en: 'There is also a recipe on how to make a ["Rich black sesame ice cream"](https://neetsha.jp/inside/comic.php?id=18005&story=1) but it was not included above since it is not really a manga.',
     },
   },
+  hanako: {
+    name: { en: "Hanako Oku", jp: "奥華子", "en-romaji": "Oku Hanako" },
+    description: {
+      en: "The name Fujimoto went by for Grave of the Fireflies VS Alien. This is also the name of a Japanese pop singer.",
+    },
+    fujimotoProof: {
+      en: "Mentioned in [this Neetsha thread dedicated to NagatoIsMe](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html).",
+    },
+  },
   nim: {
     name: { en: "NIM", jp: "ＮＩＭ" },
     description: {
