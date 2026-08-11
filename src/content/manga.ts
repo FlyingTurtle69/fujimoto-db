@@ -725,7 +725,7 @@ export const MANGA = defineRecord<Manga>()({
       en: "There's an archive [here](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) and Nagato is listed as the author, although the links to actually read the manga were not archived.",
     },
     note: {
-      en: 'You can see fanart of it [here](https://neetsha.jp/oekaki/log/?bbs=6&res=6026).\n\nFujimoto\'s comment for the first chapter was, "I have terrible memory so I write a diary manga." and his comment on the second chapter was exactly the same thing.',
+      en: 'You can see fanart of it [here](https://neetsha.jp/oekaki/log/?bbs=6&res=6026).\n\nFujimoto\'s comment for the first chapter was, "I have terrible memory so I write a diary manga." and his comment on the second chapter was exactly the same thing.\n\nThe left half of the cover is the first page of the last chapter and the right half is the first page of the first chapter.',
     },
     published: "unpublished",
   },
