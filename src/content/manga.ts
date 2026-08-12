@@ -108,7 +108,7 @@ export const MANGA = defineRecord<Manga>()({
     jpLink: "http://namakuriimu.web.fc2.com/0000index.html",
     published: "self-published",
     note: {
-      en: "[This archive](https://web.archive.org/web/20100818203149/http://namakuriimu.web.fc2.com/0000index.html) shows that it used to use a different [cover image](https://namakuriimu.web.fc2.com/0000top3.jpg). Based on the file names, it seems that before that one, it also used to use [this one](http://namakuriimu.web.fc2.com/0000top.jpg) and after that, [this one](http://namakuriimu.web.fc2.com/0000top2.jpg).\n\nThere's an [archive](https://web.archive.org/web/20110607210017/http://neetsha.jp/inside/main.php?page=7) of it being listed on Neetsha and you can read some [comments](https://web.archive.org/web/20130228013337/http://neetsha.jp/inside/comment.php?id=9023) too.",
+      en: "[This archive](https://web.archive.org/web/20100818203149/http://namakuriimu.web.fc2.com/0000index.html) shows that it used to use a different [cover image](https://namakuriimu.web.fc2.com/0000top3.jpg). Based on the file names, it seems that before that one, it also used to use [this one](http://namakuriimu.web.fc2.com/0000top.jpg) and after that, [this one](http://namakuriimu.web.fc2.com/0000top2.jpg).\n\nThere's an [archive](https://web.archive.org/web/20110607210017/http://neetsha.jp/inside/main.php?page=7) of it being listed on Neetsha and you can read some [comments](https://web.archive.org/web/20130228013337/http://neetsha.jp/inside/comment.php?id=9023) too.\n\nThe Japanese name is a play on 缶蹴り (also pronounced kan keri), which is the Japanese name of the [kick the can](https://en.wikipedia.org/wiki/Kick_the_can) game.",
     },
   },
   pasokon: {
