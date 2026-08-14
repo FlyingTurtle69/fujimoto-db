@@ -1,0 +1,127 @@
+---
+import { MANGA } from "@/content/manga";
+import NamakuriimuLayout from "@/layouts/NamakuriimuLayout.astro";
+import { displayWord, LOCALES } from "@/locale";
+import { objectKeys, objectMap } from "@/utils/object";
+import { Image } from "astro:assets";
+import { getPage } from "@/utils/image";
+import { COLLECTIONS } from "@/content/collections";
+import { REMAKE_ROUTES } from "@/content/remake";
+
+export function getStaticPaths() {
+  const mangaIds = objectKeys(MANGA).filter((id) => MANGA[id].chapters?.[0].pages);
+
+  return objectMap(LOCALES, ([locale]) => locale).flatMap((locale) =>
+    mangaIds.flatMap((manga) =>
+      MANGA[manga].chapters!.map((_, i) => ({
+        params: { locale, manga, chapter: (i + 1).toString() },
+      })),
+    ),
+  );
+}
+
+const { locale, chapter, manga } = Astro.params;
+
+const m = MANGA[manga];
+const chap = parseInt(chapter, 10);
+const { name, pages, comment } = m.chapters![chap - 1];
+const title = displayWord(name, locale);
+
+const collection = objectKeys(COLLECTIONS).find((col) => COLLECTIONS[col].manga.includes(manga));
+const parent = collection ?? manga;
+const parentLink = `/${locale}/remake/${parent}`;
+
+const { topOnly, nextPage } = REMAKE_ROUTES[parent]!;
+const topText = displayWord(
+  topOnly ? { jp: "TOP" } : { jp: "TOPに戻る", en: "Return to Top" },
+  locale,
+);
+
+const previousPage = displayWord({ jp: "前のページ", en: "Previous Page" }, locale);
+const nextPageText = displayWord({ jp: "次のページ", en: "Next Page" }, locale);
+let previousLink = undefined;
+if (chap > 1 && nextPage) {
+  previousLink = `/${locale}/remake/${manga}/${chap - 1}`;
+}
+let nextLink = undefined;
+if (chap < m.chapters!.length && nextPage) {
+  nextLink = `/${locale}/remake/${manga}/${chap + 1}`;
+}
+---
+
+<NamakuriimuLayout title={title}>
+  <div class="center">
+    <a class="black" href={parentLink}>{topText}</a>
+    <br />
+    {
+      previousLink && (
+        <a class="black" href={previousLink}>
+          {previousPage}
+        </a>
+      )
+    }
+    {
+      nextLink && (
+        <a class="black" href={nextLink}>
+          {nextPageText}
+        </a>
+      )
+    }
+  </div>
+  <center>
+    <div id="manga">
+      <h1>{title}</h1>
+      {
+        [...Array(pages).keys()].map((i) => (
+          <>
+            <>
+              <br />
+              <div class="center">
+                <Image src={getPage(manga, chap, i + 1, locale)!} alt={`Page ${i + 1}`} />
+              </div>
+              <br />
+            </>
+          </>
+        ))
+      }
+      {
+        comment && (
+          <>
+            {displayWord(comment, locale)}
+            <form
+              action="http://neetsha.com/inside/comment.php"
+              method="post"
+              accept-charset="euc-jp,us-ascii"
+            >
+              <a href="http://neetsha.com/inside/comment.php?id=9080">〒</a>
+              <input type="hidden" name="methodid" value="1" />
+              <input type="hidden" name="id" value="9080" />
+              <input type="hidden" name="enc" value="0" />
+              <input type="text" size="50" maxlength="256" name="comment" />
+              <input type="submit" name="submit" value="コメント送信" />
+            </form>
+            <td> </td>
+          </>
+        )
+      }
+    </div>
+    <div class="center">
+      {
+        previousLink && (
+          <a class="black" href={previousLink}>
+            {previousPage}
+          </a>
+        )
+      }
+      {
+        nextLink && (
+          <a class="black" href={nextLink}>
+            {nextPageText}
+          </a>
+        )
+      }
+      <br />
+      <a class="black" href={parentLink}>{topText}</a>
+    </div>
+  </center>
+</NamakuriimuLayout>

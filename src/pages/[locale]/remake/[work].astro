@@ -1,21 +1,23 @@
 ---
 import { displayWord, LOCALES } from "@/locale";
-import { objectMap } from "@/utils/object";
-import { COLLECTIONS } from "@/content/collections";
-import { MANGA } from "@/content/manga";
+import { objectKeys, objectMap } from "@/utils/object";
 import { getCover } from "@/utils/image";
 import { Image } from "astro:assets";
 import NamakuriimuLayout from "@/layouts/NamakuriimuLayout.astro";
+import { REMAKE_ROUTES, remakeName } from "@/content/remake";
 
 export function getStaticPaths() {
-  return objectMap(LOCALES, ([locale]) => ({ params: { locale } }));
+  return objectKeys(LOCALES).flatMap((locale) =>
+    objectMap(REMAKE_ROUTES, ([work]) => ({ params: { locale, work } })),
+  );
 }
 
 const locale = Astro.params.locale;
+const workId = Astro.params.work;
+const work = REMAKE_ROUTES[Astro.params.work]!;
 
-const title = displayWord(COLLECTIONS.nagatotan.name, locale);
-const shukanShonen = displayWord({ jp: "週刊少年VIP", en: "Weekly Shonen VIP" }, locale);
-const cover = getCover("nagatotan", locale);
+const title = displayWord(remakeName(workId), locale);
+const cover = getCover(workId, locale);
 ---
 
 <NamakuriimuLayout title={title}>
@@ -30,47 +32,32 @@ const cover = getCover("nagatotan", locale);
           </td>
           <td>
             {/* not using set:html breaks markup for some reason */}
-            <a href="http://neetsha.com/inside/main.php?magazine=1" set:html={shukanShonen} />
+            <a
+              href="http://neetsha.com/inside/main.php?magazine=1"
+              set:html={displayWord(work.magazine, locale)}
+            />
           </td>
         </tr>
       </tbody>
     </table>
     <h1>{title}</h1>
-    <div id="bgi">
-      <Image src={cover!} alt="" />
-    </div>
+    {
+      work.hasCover && cover && (
+        <div id="bgi">
+          <Image src={cover} alt="" />
+        </div>
+      )
+    }
+    {
+      work.links.map(({ href, name }) => (
+        <>
+          <br />
+          &nbsp;<a href={displayWord(href, locale)}>{displayWord(name, locale)}</a>
+        </>
+      ))
+    }
     <br />
-    &nbsp;<a
-      href={displayWord(
-        {
-          jp: "http://namakuriimu.web.fc2.com/koi1.html",
-          en: "https://x.com/voixirial/status/2084797782242578904",
-        },
-        locale,
-      )}>{displayWord(MANGA.sayonaraheaven.name, locale)}(NEW)</a
-    >
-    <br />
-    &nbsp;<a href={`/${locale}/remake/pasokon/1`}
-      >{displayWord(MANGA.pasokon.chapters![0].name, locale)}</a
-    >
-    <br />
-    &nbsp;<a href={`/${locale}/remake/pasokon/2`}
-      >{displayWord(MANGA.pasokon.chapters![1].name, locale)}</a
-    >
-    <br />
-    &nbsp;<a href="http://namakuriimu.web.fc2.com/t3.html"
-      >{
-        displayWord(
-          {
-            jp: "パソコンと彼女３（描いてる途中）",
-            en: "Computer and Her 3 (in the middle of writing)",
-          },
-          locale,
-        )
-      }</a
-    >
-    <br />
-    <br />
+    {work.extraSpace && <br />}
   </div>
 
   <div id="comment">
@@ -79,11 +66,11 @@ const cover = getCover("nagatotan", locale);
         <tr>
           <td rowspan="2">
             <a href="http://neetsha.com/" target="_top">
-              <img src="/images/remake/logo.gif" alt="Neetsha" />
+              <img src="/images/remake/logo.gif" alt="Neetsha" id="neetsha-logo" />
             </a>
           </td>
           <td style="vertical-align:top;">
-            作者コメント:ついカっとなって。<br />
+            作者コメント:{displayWord(work.comment, locale)}<br />
             <form
               action="http://neetsha.com/inside/comment.php"
               method="post"
@@ -100,7 +87,12 @@ const cover = getCover("nagatotan", locale);
         </tr>
         <tr>
           <td style="vertical-align:bottom;">
-            長門は俺先生に励ましのお便りを送ろう！！ そしてＦＡをたくさんおくろう！！！！
+            {
+              displayWord(
+                work.encouragement ?? { jp: "長門は俺 先生に励ましのお便りを送ろう！！" },
+                locale,
+              )
+            }
             <table>
               <tbody>
                 <tr>

@@ -1,5 +1,5 @@
 type Entry<T> = {
-  [K in keyof T]: [K, T[K]];
+  [K in keyof T]-?: [K, T[K]];
 }[keyof T];
 
 export function objectKeys<T extends object>(object: T): (keyof T)[] {

@@ -158,6 +158,10 @@ body {
   vertical-align: bottom;
 }
 
+#neetsha-logo {
+  max-width: unset;
+}
+
 @media (max-width: 680px) {
   .namakuriimu-page input[type="text"][name="comment"] {
     box-sizing: border-box;

@@ -5,6 +5,8 @@ import type { ReleaseDate } from "@/utils/date";
 
 interface Chapter {
   name: Word;
+  pages?: number; // Only include this if remaking it
+  comment?: Word;
   mokuro?: string;
 }
 interface MangaBase {
@@ -19,7 +21,7 @@ interface MangaBase {
   summarySource?: Word;
   note?: Word;
   mokuro?: string; // Don't use this for type: series
-  chapters?: Chapter[]; // Only use this for type: series
+  chapters?: Chapter[];
 }
 
 interface UnpublishedManga extends MangaBase {
@@ -133,6 +135,7 @@ export const MANGA = defineRecord<Manga>()({
           jp: "パソコンと彼女１",
           "en-romaji": "Pasokon to Kanojo 1",
         },
+        pages: 11,
         mokuro: "パソコンと彼女１",
       },
       {
@@ -141,6 +144,7 @@ export const MANGA = defineRecord<Manga>()({
           jp: "パソコンと彼女２",
           "en-romaji": "Pasokon to Kanojo 2",
         },
+        pages: 21,
         mokuro: "パソコンと彼女２",
       },
     ],
@@ -181,6 +185,7 @@ export const MANGA = defineRecord<Manga>()({
     note: {
       en: "Based on the [comments](https://web.archive.org/web/20100928203632/http://neetsha.com/inside/comment.php?id=9335), it seems like it had something to do with Fujimoto being accepted into university.",
     },
+    chapters: [{ name: { jp: "オフレポです", en: "This happened IRL." }, pages: 17 }],
   },
   review: {
     name: {
@@ -237,11 +242,11 @@ export const MANGA = defineRecord<Manga>()({
     note: {
       en: 'This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _Tomorrow, on the Planet where War Commences_ was a one-shot work.\n\nThis work appears to have been in colour, at least partially, since there are comments complimenting the colours.\n\nIt may have had some kind of anti-war message based on the name and this comment: 「これはアメリカ人に読ませたほうがいい」("Americans should be made to read this").',
     },
+    chapters: [{ name: { jp: "まとめて読む" }, pages: 6 }],
   },
   ac: {
     name: {
-      en: "AC",
-      jp: "ＡＣ",
+      jp: "AC",
     },
     alias: "nagato",
     type: "one-shot",
@@ -256,6 +261,8 @@ export const MANGA = defineRecord<Manga>()({
     note: {
       en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _AC_ was a one-shot work.",
     },
+    // NOTE: we don't actually know if that's what it said on the page for the name
+    chapters: [{ name: { jp: "まとめて読む" }, pages: 15 }],
   },
   chinko: {
     name: {
@@ -494,7 +501,7 @@ export const MANGA = defineRecord<Manga>()({
   },
   suzumushi: {
     name: {
-      en: "Bell Cricket Recapture IRL Meetup",
+      en: "Bell Cricket Recapture IRL Report",
       jp: "鈴虫奪還オフレポ",
       "en-romaji": "Suzumushi Dakkan Ofurepo",
     },
@@ -728,6 +735,11 @@ export const MANGA = defineRecord<Manga>()({
       en: 'You can see fanart of it [here](https://neetsha.jp/oekaki/log/?bbs=6&res=6026).\n\nFujimoto\'s comment for the first chapter was, "I have terrible memory so I write a diary manga." and his comment on the second chapter was exactly the same thing.\n\nThe left half of the cover is the first page of the last chapter and the right half is the first page of the first chapter.',
     },
     published: "unpublished",
+    chapters: [
+      { name: { jp: "いち", en: "One", "en-romaji": "Ichi" }, pages: 7 },
+      { name: { jp: "に", en: "Two", "en-romaji": "Ni" }, pages: 6 },
+      { name: { jp: "劇場版", en: "Theatrical Release", "en-romaji": "Gekijōban" }, pages: 5 },
+    ],
   },
   ningyo: {
     name: { en: "Mermaid Rhapsody", jp: "人魚ラプソディ", "en-romaji": "Ningyo Rapusodi" },
