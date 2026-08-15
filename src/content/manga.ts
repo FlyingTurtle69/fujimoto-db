@@ -149,7 +149,7 @@ export const MANGA = defineRecord<Manga>()({
       },
     ],
     note: {
-      en: "[This picture of the wedding ring](http://namakuriimu.web.fc2.com/t02top.jpg) exists, although it is not linked anywhere on the website currently. It seems it at one point was the image on the [NagatoIsMe Short Story Collection](http://namakuriimu.web.fc2.com/tindex.html) page.",
+      en: "[This picture of the wedding ring](http://namakuriimu.web.fc2.com/t02top.jpg) exists, although it is not linked anywhere on the website currently. It seems it at one point was the image on the [NagatoIsMe Short Story Collection](http://namakuriimu.web.fc2.com/tindex.html) page. It was not drawn by Fujimoto, and instead was [fanart](https://neetsha.jp/oekaki/log/?bbs=4&res=1568) someone else made.",
     },
   },
   kakikata: {
