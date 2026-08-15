@@ -15,8 +15,6 @@ interface MangaBase {
   type?: "one-shot" | "series";
   date: ReleaseDate; // Date first chapter published or other main date
   dateProof: Word;
-  enLink?: string;
-  jpLink?: string;
   summary?: Word;
   summarySource?: Word;
   note?: Word;
@@ -31,6 +29,8 @@ interface UnpublishedManga extends MangaBase {
 
 interface PublishedManga extends MangaBase {
   published: "published" | "self-published";
+  enLink?: string;
+  jpLink: string;
 }
 
 export type Manga = UnpublishedManga | PublishedManga;
@@ -178,12 +178,10 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20110430111629/http://neetsha.com/inside/main.php?page=6) lists the date as 24 September and the earliest [comments](https://web.archive.org/web/20100928203632/http://neetsha.com/inside/comment.php?id=9335) for it are from that date too. This [comment](https://neetsha.jp/inside/comment.php?id=10915&limit=1000#comment_410448) asking why PANTZ was deleted was posted on 26 May 2011, so we know it was deleted before then and based on the first archived page existing, we know it was deleted after 30 April 2011.",
     },
-    published: "unpublished",
-    existenceProof: {
-      en: "There's an archive [here](https://web.archive.org/web/20100928135109/http://neetsha.com/inside/main.php?id=9335) and Nagato is listed as the author, although the links to actually read the manga were not archived. Based off of this page, we know that it was a one-shot with 17 pages.",
-    },
+    published: "self-published",
+    jpLink: "/jp/remake/pantz",
     note: {
-      en: "Based on the [comments](https://web.archive.org/web/20100928203632/http://neetsha.com/inside/comment.php?id=9335), it seems like it had something to do with Fujimoto being accepted into university.",
+      en: "This was deleted. There's an archive [here](https://web.archive.org/web/20100928135109/http://neetsha.com/inside/main.php?id=9335) and Nagato is listed as the author but the links for actually reading the manga were not archived. The image files for the manga were recovered by guessing the URLs for them and these luckily not being deleted. The URLs are all like [this](http://neetel.neetsha.com/upload/9/3/9335/1.jpg) with the files being the numbers 1 to 16 and then 18.",
     },
     chapters: [{ name: { jp: "オフレポです", en: "This happened IRL." }, pages: 17 }],
   },
@@ -233,14 +231,12 @@ export const MANGA = defineRecord<Manga>()({
     type: "one-shot",
     date: { year: 2011, month: 4, day: 6, certainty: "=" },
     dateProof: {
-      en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) lists the updated date as 6 April and the [comments page](https://web.archive.org/web/20130301002554/http://neetsha.jp/inside/comment.php?id=10591)'s earliest comments are dated 6 April 2011.",
+      en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) lists the updated date as 6 April and the [comments page](https://web.archive.org/web/20130301002554/http://neetsha.jp/inside/comment.php?id=10591)'s earliest comments are dated 6 April 2011. By the way, there is an older [archive](https://web.archive.org/web/20110407180224/http://neetsha.com/inside/comment.php?id=10591) that has some deleted comments.",
     },
-    published: "unpublished",
-    existenceProof: {
-      en: "The [comments page](https://web.archive.org/web/20130301002554/http://neetsha.jp/inside/comment.php?id=10591) for it was archived. Also, it is listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html) (though with the shortened name, 明日戦).",
-    },
+    published: "self-published",
+    jpLink: "/jp/remake/ashitasen",
     note: {
-      en: 'This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _Tomorrow, on the Planet where War Commences_ was a one-shot work.\n\nThis work appears to have been in colour, at least partially, since there are comments complimenting the colours.\n\nIt may have had some kind of anti-war message based on the name and this comment: 「これはアメリカ人に読ませたほうがいい」("Americans should be made to read this").',
+      en: "This was deleted. There's an archive [here](https://web.archive.org/web/20110407174757/http://neetsha.com/inside/main.php?id=10591) and Nagato is listed as the author but the links for actually reading the manga were not archived. The image files for the manga were recovered by guessing the URLs for them and these luckily not being deleted. The URLs are all like [this](http://neetel.neetsha.com/upload/1/0/10591/1.jpg) with the files being the numbers 1 to 6.",
     },
     chapters: [{ name: { jp: "まとめて読む" }, pages: 6 }],
   },
@@ -254,12 +250,10 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) lists the updated date as 7 April and the [comments page](https://web.archive.org/web/20111201132303/http://neetsha.jp/inside/comment.php?id=10596)'s earliest comments that we have access to are dated 7 April 2011 (though there are 8 comments that were not archived that may have been from an earlier date).",
     },
-    published: "unpublished",
-    existenceProof: {
-      en: "The [comments page](https://web.archive.org/web/20130301002624/http://neetsha.jp/inside/comment.php?id=10596) for it was archived. Also, it is listed on [one of Fujimoto's websites](http://nagatoisme.web.fc2.com/sonota.html).",
-    },
+    published: "self-published",
+    jpLink: "/jp/remake/ac",
     note: {
-      en: "This archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _AC_ was a one-shot work.",
+      en: "This was deleted. The image files for the manga were recovered by guessing the URLs for them and these luckily not being deleted. The URLs are all like [this](http://neetel.neetsha.com/upload/1/0/10596/1.jpg) with the files being the numbers 1 to 15.\n\nThis archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _AC_ was a one-shot work.",
     },
     // NOTE: we don't actually know if that's what it said on the page for the name
     chapters: [{ name: { jp: "まとめて読む" }, pages: 15 }],
@@ -728,13 +722,11 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "Neetsha's [tweet](https://x.com/neetsha/status/516243788612653058) announcing it was first released was posted at midnight of 29 September 2014. It then posted [again](https://x.com/neetsha/status/516385649880862720) at 9am and [again](https://x.com/neetsha/status/516564236223254528) at 9pm, so it seems all 3 chapters were posted on the same day. The last updated date on this [Neetsha](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) archive is also this date and the earliest archived [comment](https://web.archive.org/web/20150402082412/http://neetsha.jp/inside/comment.php?id=16884) is also from this date.",
     },
-    existenceProof: {
-      en: "There's an archive [here](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) and Nagato is listed as the author, although the links to actually read the manga were not archived.",
-    },
+    jpLink: "/jp/remake/ninchishou",
     note: {
-      en: 'You can see fanart of it [here](https://neetsha.jp/oekaki/log/?bbs=6&res=6026).\n\nFujimoto\'s comment for the first chapter was, "I have terrible memory so I write a diary manga." and his comment on the second chapter was exactly the same thing.\n\nThe left half of the cover is the first page of the last chapter and the right half is the first page of the first chapter.',
+      en: "This was deleted. There's an archive [here](https://web.archive.org/web/20150402080749/https://neetsha.jp/inside/comic.php?id=16884) and Nagato is listed as the author but the links for actually reading the manga were not archived. The image files for the manga were recovered by guessing the URLs for them and these luckily not being deleted. The URLs are all like [this](http://neetel.neetsha.com/upload/1/6/16884/1.jpg) with the files being the numbers 1 to 18.\n\nYou can see fanart of this manga [here](https://neetsha.jp/oekaki/log/?bbs=6&res=6026).\n\nFujimoto's comment for the first chapter was, \"I have terrible memory so I write a diary manga.\" and his comment on the second chapter was exactly the same thing.\n\nThe left half of the cover is the first page of the last chapter and the right half is the first page of the first chapter.",
     },
-    published: "unpublished",
+    published: "self-published",
     chapters: [
       { name: { jp: "いち", en: "One", "en-romaji": "Ichi" }, pages: 7 },
       { name: { jp: "に", en: "Two", "en-romaji": "Ni" }, pages: 6 },

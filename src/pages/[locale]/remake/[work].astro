@@ -18,6 +18,8 @@ const work = REMAKE_ROUTES[Astro.params.work]!;
 
 const title = displayWord(remakeName(workId), locale);
 const cover = getCover(workId, locale);
+
+const authorsComment = displayWord({ jp: "作者コメント", en: "Author's Comment" }, locale);
 ---
 
 <NamakuriimuLayout title={title}>
@@ -70,7 +72,7 @@ const cover = getCover(workId, locale);
             </a>
           </td>
           <td style="vertical-align:top;">
-            作者コメント:{displayWord(work.comment, locale)}<br />
+            {authorsComment}:{displayWord(work.comment, locale)}<br />
             <form
               action="http://neetsha.com/inside/comment.php"
               method="post"
