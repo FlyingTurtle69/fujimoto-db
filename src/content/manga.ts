@@ -533,7 +533,7 @@ export const MANGA = defineRecord<Manga>()({
   },
   suzumushi: {
     name: {
-      en: "Bell Cricket Recapture IRL Report",
+      en: "IRL Bell Cricket Recapture",
       jp: "鈴虫奪還オフレポ",
       "en-romaji": "Suzumushi Dakkan Ofurepo",
     },
