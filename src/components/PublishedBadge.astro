@@ -14,13 +14,15 @@ const { published } = manga;
 const TEXT = {
   published: { en: "Published", jp: "公開済み" },
   "self-published": { en: "Self-Published", jp: "自主制作" },
-  unpublished: { en: "Not Published", jp: "未公開" },
+  unpublished: { en: "Unpublished", jp: "未公開" },
+  deleted: { en: "Deleted", jp: "削除済み" },
 } as const;
 
 const CLASS = {
   published: "badge-success",
-  "self-published": "badge-warning",
+  "self-published": "badge-info",
   unpublished: "badge-error",
+  deleted: "badge-warning",
 } as const;
 ---
 

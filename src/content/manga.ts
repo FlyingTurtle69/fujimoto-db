@@ -23,7 +23,7 @@ interface MangaBase {
 }
 
 interface UnpublishedManga extends MangaBase {
-  published: "unpublished";
+  published: "unpublished" | "deleted";
   existenceProof: Word;
 }
 
@@ -71,7 +71,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20100212163240/http://neetsha.com:80/inside/main.php) lists the date as 11 February and the earliest [comments](https://web.archive.org/web/20100213231755/http://neetsha.com/inside/comment.php?id=7950) for it are from that date too. ",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "There's an archive [here](https://web.archive.org/web/20100213231859/http://neetsha.com/inside/main.php?id=7950) and Nagato is listed as the author, although the links to actually read the manga were not archived. At the time of this archive, it had 1 chapter and 19 pages. It was likely a one-shot since Fujimoto said that this is just a break from _A Forced Game_ and there's only 1 chapter in the archive, but the archive was captured only 2 days after it released so it's possible there were other chapters.",
     },
@@ -90,7 +90,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20100414175128/http://neetsha.com/inside/main.php?page=2) lists the date as 15 March.",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20100414175128/http://neetsha.com/inside/main.php?page=2) lists it as being made by NagatoIsMe.",
     },
@@ -164,7 +164,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20100827073635/http://neetsha.com/inside/main.php?magazine=2&t=0) lists it as the date.",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "An archive of the [home page](https://web.archive.org/web/20100828185135/https://www.geocities.jp/notitel_swf/KIKEN/index.html) list _NagatoIsMe_ as one of the works, with an author of the same name. Note that the font is black so you have to select the text to read it. The page where you could actually read the manga was not archived.",
     },
@@ -497,7 +497,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/224510507372130306). From [this archive](https://web.archive.org/web/20130704175305/http://neetsha.jp/inside/comic.php?id=13388) we know that it was deleted before 4 July 2013.",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "Listed in a Neetsha BBS [thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) dedicated to NagatoIsMe. Also mentioned in a 5ch thread (archived [here](https://kako.5ch.io/test/read.cgi/wcomic/1468548781/)) dedicated to _Fire Punch_. It is also listed on this [Neetsha archive](https://web.archive.org/web/20120823155008/http://neetsha.jp/inside/main.php?page=2).",
     },
@@ -543,7 +543,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/270518663034052609).",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "The Neetsha Twitter account posted that he released it.",
     },
@@ -559,7 +559,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "[Neetsha's Twitter](https://x.com/neetsha/status/308916055223435264) posted that it was released on this date. There is also a post in 新都社マロン 読み専スレ that looks like a copy-paste of a fastneet search. This search lists the last updated date as 5 March. The earliest post that directly mentions _KillFull_ was posted on 6 March 2013. There was a post on 5 March 2013 saying that NagatoIsMe has a new work, which is probably referring to this.",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "There are a few posts in 新都社マロン 読み専スレ that mention it. To read these, go [here](https://w.atwiki.jp/neetsha-marron/) and download the 21-30 and 31-40 zip files. Then unzip and you will probably have to convert to utf-8 to be able to read it.",
     },
@@ -579,7 +579,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20130324023734/https://neetsha.jp/inside/main.php) lists the last updated date as 23 March 2013. [Neetsha's Twitter](https://x.com/neetsha/status/315387810532167680) also announced that it was released on this date. The second post mentioning it on [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) seemed to think it had been deleted, so it was likely deleted before that post was made, 30 March 2013. It being deleted may have coincided with the end of the tournament's first round (see below).",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "This [archived Neetsha page](https://web.archive.org/web/20130324023734/https://neetsha.jp/inside/main.php) lists it, [this thread](https://bbs.neetsha.jp/board/kako/1344/13446/1344690628.html) has references to it, and there are references to it in 新都社マロン 読み専スレ. To access the last one, go [here](https://w.atwiki.jp/neetsha-marron/) and download the 21-30 and 31-40 zip files. Then unzip and you will probably have to convert to utf-8 to be able to read it.",
     },
@@ -646,7 +646,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/389766073714618368).",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "The Neetsha Twitter account posted that he released it.",
     },
@@ -724,7 +724,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this [date](https://x.com/neetsha/status/503387598572630016).",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "The Neetsha Twitter account posted that he released it.",
     },
@@ -740,7 +740,7 @@ export const MANGA = defineRecord<Manga>()({
     dateProof: {
       en: "The Neetsha Twitter account (which at the time was [automated](https://web.archive.org/web/20140212043817/twitter.com/neetsha)) posted that it released on this date.",
     },
-    published: "unpublished",
+    published: "deleted",
     existenceProof: {
       en: "This automated [tweet](https://x.com/neetsha/status/514382840348172288) by Neetsha is about it. As of now, this is the only know reference to it.",
     },
