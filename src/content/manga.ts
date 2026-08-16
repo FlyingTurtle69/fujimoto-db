@@ -62,7 +62,7 @@ export const MANGA = defineRecord<Manga>()({
   },
   hanma: {
     name: {
-      en: "Yujiro Hanma-chan",
+      en: "Yujiro Hammy",
       jp: "範馬勇次郎子ちゃん",
       "en-romaji": "Hamma Yūjirō-kochan",
     },
@@ -152,6 +152,26 @@ export const MANGA = defineRecord<Manga>()({
       en: "[This picture of the wedding ring](http://namakuriimu.web.fc2.com/t02top.jpg) exists, although it is not linked anywhere on the website currently. It seems it at one point was the image on the [NagatoIsMe Short Story Collection](http://namakuriimu.web.fc2.com/tindex.html) page. It was not drawn by Fujimoto, and instead was [fanart](https://neetsha.jp/oekaki/log/?bbs=4&res=1568) someone else made.",
     },
   },
+  horror: {
+    name: {
+      jp: "夏ホラー漫画企画2010棄権作品\n長門は俺",
+      "en-romaji": "Natsu Horā Manga Kikaku 2010 Kiken Sakuhin\nNagatoWaOre",
+      en: "2010 Summer Horror Manga Project Withdrawn Works\nNagatoIsMe",
+    },
+    alias: "nagato",
+    type: "one-shot",
+    date: { year: 2010, month: 8, day: 19, certainty: "=" },
+    dateProof: {
+      en: "This [archived Neetsha page](https://web.archive.org/web/20100827073635/http://neetsha.com/inside/main.php?magazine=2&t=0) lists it as the date.",
+    },
+    published: "unpublished",
+    existenceProof: {
+      en: "An archive of the [home page](https://web.archive.org/web/20100828185135/https://www.geocities.jp/notitel_swf/KIKEN/index.html) list _NagatoIsMe_ as one of the works, with an author of the same name. Note that the font is black so you have to select the text to read it. The page where you could actually read the manga was not archived.",
+    },
+    note: {
+      en: "This was part of a collection of works by different authors that seemed to purposely not participate in the [2010 Summer Horror Manga Project](https://web.archive.org/web/20100823051049/http://green.ribbon.to/~hekatoninka/index3.html).\n\nSome of the comments for the collection were archived [here](https://web.archive.org/web/20100828054744/http://neetsha.com/inside/comment.php?id=9095), although none of the archived ones mention Nagato.",
+    },
+  },
   kakikata: {
     name: {
       en: "Neetsha Artist Manga Drawing Method Anthology\nNagatoIsMe Edition",
@@ -202,6 +222,24 @@ export const MANGA = defineRecord<Manga>()({
     published: "self-published",
     note: {
       en: "The manga that's reviewed in chapter 2 is 彷徨うことにはもう慣れた？ which can be read [here](https://web.archive.org/web/20100415195138/http://www.geocities.jp/kawazunohoukou/). There is a [comment](https://neetsha.jp/inside/comment.php?id=6682) saying they came from the review manga. The [fanart](http://namakuriimu.web.fc2.com/retop.jpg) Fujimoto drew for it probably used to be the cover image. The other manga mentioned in chapter 2 is [家族がいた](https://neetsha.jp/inside/comic.php?id=8535).\n\nThe manga that's reviewed in chapter 3 is [ナックルボンバー](https://neetsha.jp/inside/comic.php?id=7020). The current cover image is the fanart Fujimoto drew for it.\n\nYou can read contemporary [comments](https://web.archive.org/web/20101019193752/http://neetsha.com/inside/comment.php?id=9455) about the manga on Neetsha.",
+    },
+  },
+  chibimaruko: {
+    name: {
+      en: "Chibi Maruko-chan has Blunt Bangs Right?",
+      jp: "ちびまる子ちゃんってぱっつんだよね",
+      "en-romaji": "Chibi Maruko-chan tte Pattsun da yo ne",
+    },
+    alias: "nagato",
+    type: "one-shot",
+    date: { year: 2010, month: 10, day: 24, certainty: "=" },
+    dateProof: {
+      en: "The earliest [comments](https://neetsha.jp/inside/comment.php?id=9473&limit=1000) that mention NagatoIsMe are from this date.",
+    },
+    published: "self-published",
+    jpLink: "https://neetsha.jp/inside/comic.php?id=9473&story=4",
+    note: {
+      en: "This is one work of an anthology made by a bunch of Neetsha artists.\n\nIt doesn't actually say that this was made by Nagato, but some of the comments seem to suggest that one of the works in the anthology was made by him, and this one looks the most like his artstyle. Additionally, there is a character in the show Chibi Maruko-chan that has the same name as Fujimoto's current Twitter account, [Koharu Nagayama](/en/alias/nagayama).",
     },
   },
   sayonaraheaven: {
