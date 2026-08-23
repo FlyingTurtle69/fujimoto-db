@@ -5,6 +5,7 @@ import { getCover } from "@/utils/image";
 import { Image } from "astro:assets";
 import NamakuriimuLayout from "@/layouts/NamakuriimuLayout.astro";
 import { REMAKE_ROUTES, remakeName } from "@/content/remake";
+import NeetshaLogo from "@/components/remake/NeetshaLogo.astro";
 
 export function getStaticPaths() {
   return objectKeys(LOCALES).flatMap((locale) =>
@@ -20,6 +21,11 @@ const title = displayWord(remakeName(workId), locale);
 const cover = getCover(workId, locale);
 
 const authorsComment = displayWord({ jp: "作者コメント", en: "Author's Comment" }, locale);
+const encouragement = displayWord(
+  work.encouragement ?? { jp: "長門は俺 先生に励ましのお便りを送ろう！！" },
+  locale,
+);
+const authorsComFull = authorsComment + ":" + displayWord(work.comment, locale);
 ---
 
 <NamakuriimuLayout title={title}>
@@ -65,45 +71,85 @@ const authorsComment = displayWord({ jp: "作者コメント", en: "Author's Com
   <div id="comment">
     <table>
       <tbody>
-        <tr>
-          <td rowspan="2">
-            <a href="http://neetsha.com/" target="_top">
-              <img src="/images/remake/logo.gif" alt="Neetsha" id="neetsha-logo" />
-            </a>
-          </td>
-          <td style="vertical-align:top;">
-            {authorsComment}:{displayWord(work.comment, locale)}<br />
-            <form
-              action="http://neetsha.com/inside/comment.php"
-              method="post"
-              accept-charset="euc-jp,us-ascii"
-            >
-              <a href="http://neetsha.com/inside/comment.php?id=9080">〒</a>
-              <input type="hidden" name="methodid" value="1" />
-              <input type="hidden" name="id" value="9080" />
-              <input type="hidden" name="enc" value="0" />
-              <input type="text" size="50" maxlength="256" name="comment" />
-              <input type="submit" name="submit" value="コメント送信" />
-            </form>
-          </td>
-        </tr>
-        <tr>
-          <td style="vertical-align:bottom;">
-            {
-              displayWord(
-                work.encouragement ?? { jp: "長門は俺 先生に励ましのお便りを送ろう！！" },
-                locale,
-              )
-            }
-            <table>
-              <tbody>
-                <tr>
-                  <td> </td>
-                </tr>
-              </tbody>
-            </table>
-          </td>
-        </tr>
+        {
+          work.neetshaEncourage ? (
+            <>
+              <tr>
+                <NeetshaLogo />
+                <td style="vertical-align:top;">
+                  {authorsComFull}
+                  <br />
+                </td>
+              </tr>
+              <tr>
+                <td style="vertical-align:bottom;">
+                  {encouragement}
+                  <form action="http://neetsha.com/inside/comment.php" method="post">
+                    <table>
+                      <tbody>
+                        <tr>
+                          <td>
+                            <a href="http://neetsha.com/inside/comment.php?id=9080">
+                              <span class="post">〒</span>
+                            </a>
+                          </td>
+                          <td>
+                            <input
+                              type="text"
+                              name="comment"
+                              value=""
+                              maxlength="256"
+                              style="width:360px;"
+                            />
+                          </td>
+                          <td>
+                            <input type="checkbox" name="sage" value="1" />
+                            sage
+                          </td>
+                          <td>
+                            <input type="submit" name="submit" value="送信" />
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </form>
+                </td>
+              </tr>
+            </>
+          ) : (
+            <>
+              <tr>
+                <NeetshaLogo />
+                <td style="vertical-align:top;">
+                  {authorsComFull}
+                  <br />
+                  <form
+                    action="http://neetsha.com/inside/comment.php"
+                    method="post"
+                    accept-charset="euc-jp,us-ascii"
+                    style="margin-block-end: 1em;"
+                  >
+                    <a href="http://neetsha.com/inside/comment.php?id=9080">〒</a>
+                    <input type="text" size="50" maxlength="256" name="comment" />
+                    <input type="submit" name="submit" value="コメント送信" />
+                  </form>
+                </td>
+              </tr>
+              <tr>
+                <td style="vertical-align:bottom;">
+                  {encouragement}
+                  <table>
+                    <tbody>
+                      <tr>
+                        <td> </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+            </>
+          )
+        }
       </tbody>
     </table>
   </div>

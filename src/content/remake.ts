@@ -38,6 +38,7 @@ interface Remake {
   extraSpace?: boolean; // extra space under the chapters
   topOnly?: boolean; // Doesn't show に戻る
   nextPage?: boolean; // Show next and previous page buttons
+  neetshaEncourage?: boolean; // Neetsha style encouragement
 }
 
 const KIBON = { jp: "別冊少女きぼん" };
@@ -81,6 +82,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     comment: {
       jp: "実際にあった話です（fact）。",
     },
+    neetshaEncourage: true,
   },
   ashitasen: {
     magazine: KIBON,
@@ -88,6 +90,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     comment: {
       jp: "コミスタ使いこなせるようになったら新連載する",
     },
+    neetshaEncourage: true,
   },
   ac: {
     magazine: KIBON,
@@ -95,6 +98,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     comment: {
       jp: "いえーい＾＾みんなみてるー＾＾？",
     },
+    neetshaEncourage: true,
   },
   ninchishou: {
     magazine: { jp: "まんがニートぷげら" },
@@ -103,6 +107,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
       jp: "今回の話で誤字を発見しました　みなさんも探してみてください",
     },
     nextPage: true,
+    neetshaEncourage: true,
   },
 };
 
