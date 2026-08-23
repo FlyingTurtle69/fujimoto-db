@@ -68,9 +68,11 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     ],
     comment: {
       jp: "ついカっとなって。",
+      en: "I snapped.",
     },
     encouragement: {
       jp: "長門は俺先生に励ましのお便りを送ろう！！ そしてＦＡをたくさんおくろう！！！！",
+      en: "Let's send a word of encouragement to NagatoIsMe!! Also let's send lots of fanart!!!!",
     },
     hasCover: true,
     extraSpace: true,
@@ -81,6 +83,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     links: remadeChapters("pantz"),
     comment: {
       jp: "実際にあった話です（fact）。",
+      en: "This story actually happened (fact).",
     },
     neetshaEncourage: true,
   },
@@ -89,6 +92,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     links: remadeChapters("ashitasen"),
     comment: {
       jp: "コミスタ使いこなせるようになったら新連載する",
+      en: "Once I get a hang of ComicStudio, I'll start a new series",
     },
     neetshaEncourage: true,
   },
@@ -97,6 +101,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     links: remadeChapters("ac"),
     comment: {
       jp: "いえーい＾＾みんなみてるー＾＾？",
+      en: "Yayyy ^ ^ Is everyone watching ^ ^ ?",
     },
     neetshaEncourage: true,
   },
@@ -105,6 +110,7 @@ export const REMAKE_ROUTES: Partial<Record<RemakeId, Remake>> = {
     links: remadeChapters("ninchishou"),
     comment: {
       jp: "今回の話で誤字を発見しました　みなさんも探してみてください",
+      en: "I found some typos in this time's story. Everyone please also try to find them",
     },
     nextPage: true,
     neetshaEncourage: true,

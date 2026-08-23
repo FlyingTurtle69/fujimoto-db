@@ -22,10 +22,14 @@ const cover = getCover(workId, locale);
 
 const authorsComment = displayWord({ jp: "作者コメント", en: "Author's Comment" }, locale);
 const encouragement = displayWord(
-  work.encouragement ?? { jp: "長門は俺 先生に励ましのお便りを送ろう！！" },
+  work.encouragement ?? {
+    jp: "長門は俺 先生に励ましのお便りを送ろう！！",
+    en: "Let's send a word of encouragement to NagatoIsMe!!",
+  },
   locale,
 );
-const authorsComFull = authorsComment + ":" + displayWord(work.comment, locale);
+const separator = locale === "jp" ? ":" : ": ";
+const authorsComFull = authorsComment + separator + displayWord(work.comment, locale);
 ---
 
 <NamakuriimuLayout title={title}>
@@ -102,12 +106,14 @@ const authorsComFull = authorsComment + ":" + displayWord(work.comment, locale);
                               style="width:360px;"
                             />
                           </td>
+                          {/* Prettier would format it so it added an extra space if I didn't use the set:html */}
+                          <td set:html={`<input type="checkbox" name="sage" value="1" />sage`} />
                           <td>
-                            <input type="checkbox" name="sage" value="1" />
-                            sage
-                          </td>
-                          <td>
-                            <input type="submit" name="submit" value="送信" />
+                            <input
+                              type="submit"
+                              name="submit"
+                              value={displayWord({ jp: "送信", en: "Send" }, locale)}
+                            />
                           </td>
                         </tr>
                       </tbody>

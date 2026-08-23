@@ -33,6 +33,8 @@ interface PublishedManga extends MangaBase {
   jpLink: string;
 }
 
+const MATOMETEYOMU = { jp: "まとめて読む", en: "Read in full" };
+
 export type Manga = UnpublishedManga | PublishedManga;
 
 export const MANGA = defineRecord<Manga>()({
@@ -276,7 +278,7 @@ export const MANGA = defineRecord<Manga>()({
     note: {
       en: "This was deleted. There's an archive [here](https://web.archive.org/web/20110407174757/http://neetsha.com/inside/main.php?id=10591) and Nagato is listed as the author but the links for actually reading the manga were not archived. The image files for the manga were recovered by guessing the URLs for them and these luckily not being deleted. The URLs are all like [this](http://neetel.neetsha.com/upload/1/0/10591/1.jpg) with the files being the numbers 1 to 6.",
     },
-    chapters: [{ name: { jp: "まとめて読む" }, pages: 6 }],
+    chapters: [{ name: MATOMETEYOMU, pages: 6 }],
   },
   ac: {
     name: {
@@ -294,7 +296,7 @@ export const MANGA = defineRecord<Manga>()({
       en: "This was deleted. The image files for the manga were recovered by guessing the URLs for them and these luckily not being deleted. The URLs are all like [this](http://neetel.neetsha.com/upload/1/0/10596/1.jpg) with the files being the numbers 1 to 15.\n\nThis archived [Neetsha page](https://web.archive.org/web/20110607205929/http://neetsha.jp/inside/main.php?page=3) and [this contemporary manga](https://pierrot.fool.jp/comic/nounaioff/n4.html) state that _AC_ was a one-shot work.",
     },
     // NOTE: we don't actually know if that's what it said on the page for the name
-    chapters: [{ name: { jp: "まとめて読む" }, pages: 15 }],
+    chapters: [{ name: MATOMETEYOMU, pages: 15 }],
   },
   chinko: {
     name: {
