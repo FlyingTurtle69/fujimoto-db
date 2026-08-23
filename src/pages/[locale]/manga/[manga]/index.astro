@@ -92,7 +92,9 @@ const TYPE = {
   <MarkdownSection heading={{ en: "Evidence for Date", jp: "日付の証拠" }} text={dateProof} />
   <MarkdownSection
     heading={{ en: "Evidence for Existence", jp: "存在の証拠" }}
-    text={thisManga.published === "unpublished" ? thisManga.existenceProof : undefined}
+    text={thisManga.published === "unpublished" || thisManga.published === "deleted"
+      ? thisManga.existenceProof
+      : undefined}
   />
   <MarkdownSection heading={{ en: "Note" }} text={note} />
 </Layout>
