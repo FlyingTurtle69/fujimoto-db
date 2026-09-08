@@ -187,6 +187,8 @@ export const MANGA = defineRecord<Manga>()({
       en: "The earliest [comment](https://neetsha.jp/inside/comment.php?id=9291&page=3&limit=50) mentioning NagatoIsMe was posted on that date. It was at midnight though so it's very possible that it was posted the day before. The earliest comments at all were from the 16th, but the comments are for the anthology as a whole which I think was gradually added to over a few days.",
     },
     jpLink: "https://neetsha.jp/inside/comic.php?id=9291&story=23",
+    enLink:
+      "https://mangadex.org/title/a36259df-5a74-4bd4-8d33-1d3df22191fa/neetsha-sakka-no-manga-no-kakikata-anthology",
     published: "self-published",
     note: {
       en: "This is one work of an anthology made by a bunch of Neetsha artists.",
